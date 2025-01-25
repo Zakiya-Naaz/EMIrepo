@@ -6,7 +6,7 @@ def home():
 
 @app.route("/health/")
 def health():
-    return "Active"
+    return "/"
 
 if __name__=="__main__":
     app.run(debug=true)
