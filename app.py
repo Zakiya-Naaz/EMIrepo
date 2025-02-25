@@ -4,10 +4,9 @@ from flask import flask
 def home():
     return "EMI App"
 
-@app.route("/health")
+@app.route("/health/")
 def health():
     return "Active"
 
 if __name__=="__main__":
     app.run(debug=true)
-        
