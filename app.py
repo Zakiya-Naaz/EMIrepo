@@ -1,12 +1,20 @@
 from flask import flask
 
-@app.route("/")
-def home():
-    return "EMI App"
+@app.route("/profile")
+def profile():
+    return "profile"
 
-@app.route("/health/")
-def health():
-    return "/"
+@app.route("/loan")
+def loan():
+    return "loan tracking"
+
+@app.route("/admin")
+def admin():
+    return "Admin Control"    
+
+@app.route("/emi")
+def emi():
+    return "emi plan"
 
 if __name__=="__main__":
     app.run(debug=true)
