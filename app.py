@@ -4,17 +4,9 @@ from flask import flask
 def profile():
     return "profile"
 
-@app.route("/loan")
-def loan():
-    return "loan tracking"
-
-@app.route("/admin")
-def admin():
-    return "Admin Control"    
-
-@app.route("/emi")
-def emi():
-    return "emi plan"
+@app.route("/health/")
+def health():
+    return "Active"
 
 if __name__=="__main__":
     app.run(debug=true)
